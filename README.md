@@ -16,10 +16,9 @@
 ## 3. 安装方法
 
 1. 确保本机已安装 Python 3.10 及以上版本。
-2. 将本 Skill 文件夹（`make-knowledge-cards`）整体复制到 Skill 目录下，保留完整目录结构：
+2. 将本 Skill 目录整体复制到 Skill 目录下，保留完整目录结构：
 
 ```
-make-knowledge-cards/
 ├── SKILL.md
 ├── scripts/
 │   └── generate_cards.py

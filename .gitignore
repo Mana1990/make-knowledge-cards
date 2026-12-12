@@ -1,0 +1,23 @@
+# Python 缓存与编译产物
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 临时文件
+*.tmp
+*.temp
+*.bak
+*.log
+
+# 环境变量与密钥
+.env
+.env.*
+*.secret
+
+# 系统/编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
